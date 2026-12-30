@@ -15,6 +15,7 @@ public sealed class UncapDefenceMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Settings.Language = context.Language.StartsWith("zh", StringComparison.OrdinalIgnoreCase) ? UncapSettings.Chinese : UncapSettings.English;
         var group = context.AddSettings(Settings);
         context.AddSystem("uncap-defence", _ => new UncapFilter(), SystemAnchor.End);

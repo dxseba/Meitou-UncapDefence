@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Ceiling 100%"
+msgstr "Потолок 100%"
+
+msgid "Hotkey >> press a key <<"
+msgstr "Назначение >> нажмите клавишу <<"
+
+msgid "Readout: idle"
+msgstr "Показания: ожидание"
+
+msgid "Show or hide the defence cap cards"
+msgstr "Показать или скрыть защитные карточки"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Off: vanilla. Amplify: the wider the level gap, the nearer the ceiling. Threshold: the ceiling at the full gap."
+msgstr "Ванильный. Усильте: чем шире разрыв уровня, тем ближе потолок. Порог: потолок в полном зазоре."
+
+msgid "Pressure scale (levels)"
+msgstr "Шкала давления (уровни)"
+
+msgid "Amplify: the gap at which about 63 % of the way to the ceiling (or to 0) is made."
+msgstr "Усилить: зазор, при котором производится около 63% пути к потолку (или до 0)."
+
+msgid "Full gap (levels)"
+msgstr "Полный разрыв (уровни)"
+
+msgid "Threshold: the gap at which the ceiling (or 0) is reached."
+msgstr "Порог: промежуток, при котором достигается потолок (или 0)."
+
+msgid "Ceiling (%)"
+msgstr "Потолок (%)"
+
+msgid "The highest block or dodge chance."
+msgstr "Самый высокий шанс блокировки или уклонения."
+
+msgid "Floor"
+msgstr "пол"
+
+msgid "The lowest block or dodge chance, as a fraction (the original's Floor, at most 0.5)."
+msgstr "Самый низкий шанс блокировки или уклонения, как доля (оригинальный пол, самое большее) 0.5)."
+
+msgid "Card language"
+msgstr "Язык карт"
+
+msgid "Hide the cards"
+msgstr "Спрячь карты"
+
+msgid "The toggle key (Ctrl+K by default, Controls page) shows and hides them too."
+msgstr "Ключ для переключения ()Ctrl+K По умолчанию страница «Контроль» показывает и скрывает их."
